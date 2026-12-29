@@ -2,7 +2,7 @@
 <html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A két torony – kapcsolódás próba</title>
 <meta name="claude:search" content="Próbaoldal egy kétszemélyes szabadulójátékhoz: két telefon QR-kóddal vagy beírt kódszóval kapcsolódik össze. Pergamen hangulatú, magyar nyelvű lap.">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>/* VOICE: meleg, könyvszerű, egy hobbit krónikája – rajongóknak
    IDEA: a Vörös Könyv: pergamenlapok, tintarajzok, kézzel rajzolt Középfölde-térkép, amit szabadon bejártok
    PICTURE: a térkép maga, vörös pecsétekkel; minden lapon egy tintavignetta, és a kellék, amit kézbe vesztek
@@ -390,7 +390,8 @@ ol.hor{margin:8px 0 0;padding-left:22px}ol.hor li{margin:4px 0;font-style:italic
 .role b{font:700 19px/1.2 "Cinzel",Georgia,serif}.role:hover{background:#fff6e2;box-shadow:0 0 0 3px #EAA04C40}
 .role.w{border-left:8px solid #656444}.role.e{border-left:8px solid #46566C}
 .center{text-align:center}.row.mid{justify-content:center}
-</style></head><body><div class="book"><header class="top"><p class="k">Próbaoldal, a játék még nincs benne</p><h1>A két torony</h1><p class="s">Összekapcsolódik a két telefon?</p></header><main class="wrap" id="stage"></main></div>
+</style></head><body><div class="book"><header class="top"><p class="k">Próbaoldal, a játék még nincs benne</p><h1>A két torony</h1><p class="s">Összekapcsolódik a két telefon?</p></header><main class="wrap" id="stage"><p id="tolt">Ha ez a mondat pár másodperc után is itt van, akkor ez csak előnézet, és nem fut benne a program. Nyisd meg az oldalt böngészőben, a webcímén.</p></main></div>
+<script>window.onerror=function(m,f,l){var e=document.getElementById("tolt");if(e)e.textContent="Hiba: "+m+" ("+l+". sor)"}</script>
 <script>//---------------------------------------------------------------------
 //
 // QR Code Generator for JavaScript
